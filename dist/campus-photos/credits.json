@@ -1,0 +1,62 @@
+[
+  {
+    "id": "campus",
+    "title": "Campus center",
+    "author": "Grandmaster Huon",
+    "year": "2024",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SFSU_campus_center.jpg",
+    "path": "campus-photos/campus.webp"
+  },
+  {
+    "id": "CCSC",
+    "title": "Cesar Chavez Student Center",
+    "author": "Mariwlqs",
+    "year": "2023",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cesar_Chavez_Student_Center%2C_November_29%2C_2023.jpg",
+    "path": "campus-photos/ccsc.webp"
+  },
+  {
+    "id": "LIB",
+    "title": "J. Paul Leonard Library",
+    "author": "Mariwlqs",
+    "year": "2023",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SFSU_Library_3.jpg",
+    "path": "campus-photos/lib.webp"
+  },
+  {
+    "id": "HUM",
+    "title": "Humanities Building",
+    "author": "Michael Fraley",
+    "year": "2017",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SFSU_Humanities_Building.jpg",
+    "path": "campus-photos/hum.webp"
+  },
+  {
+    "id": "ADM",
+    "title": "Administration Building",
+    "author": "Mariwlqs",
+    "year": "2023",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SFSU_Administration_Building.jpg",
+    "path": "campus-photos/adm.webp"
+  },
+  {
+    "id": "VIL",
+    "title": "Village at Centennial Square",
+    "author": "Michael Fraley",
+    "year": "2017",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Village_at_Centennial_Square%2C_exterior%2C_SFSU_%28July_2017%29.jpg",
+    "path": "campus-photos/vil.webp"
+  }
+]
